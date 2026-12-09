@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expô Jaíba 2027</title>
+<meta name="claude:search" content="Site oficial de divulgação da Expô Jaíba 2027, de 21 a 25 de abril no Parque de Exposições de Jaíba-MG. Página única com programação de shows por dia, preços dos passaportes Pista e Camarote, pontos de venda, apresentação do evento e localização. Visual em azul intenso, turquesa e amarelo, no estilo de cartaz de festa agropecuária.">
+<meta name="description" content="Expô Jaíba 2027 — 21 a 25 de abril, Parque de Exposições de Jaíba-MG. Programação, passaportes e pontos de venda.">
+<meta name="theme-color" content="#0a2fa0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cartaz de festa agropecuária — alto, festivo, direto, fácil de ler no celular.
+   IDEA: a página se comporta como o próprio cartaz da Expô: faixa de ícones do agro, datas grandes em amarelo.
+   PICTURE: a arte oficial da programação emoldurada na abertura, sobre gradiente azul→turquesa.
+   COLOUR/TYPE: azul intenso dominante, turquesa de apoio, amarelo de destaque, branco/creme; Anton + Archivo.
+   LAYOUT: cabeçalho fixo; seções em faixas de largura total; cartões em grade que vira coluna no celular. */
+:root{color-scheme:dark;--azul:#0a2fa0;--azul2:#06217a;--fundo:#041a5c;--turq:#12c2b0;--amarelo:#ffc21a;--creme:#fbf3df;--ink:#fff;--suave:#c9d6ff;--linha:rgba(255,255,255,.16)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--fundo);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:.01em}
+h2{font-size:clamp(34px,6vw,52px)}
+a{color:inherit}img{max-width:100%;display:block}
+section[tabindex="-1"]:focus{outline:none}
+:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.lead{color:var(--suave);max-width:62ch;margin:10px auto 0}
+.head{text-align:center;margin-bottom:clamp(28px,4vw,48px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:999px;font-weight:800;text-decoration:none;font-size:16px;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-am{background:var(--amarelo);color:#08206b}
+.btn-cl{border-color:#fff;color:#fff}.btn-cl:hover{background:rgba(255,255,255,.12)}
+.faixa{height:34px;background:url(faixa-agro.webp) repeat-x center/auto 100%;opacity:.9}
+.skip{position:absolute;left:12px;top:-60px;z-index:60;background:var(--amarelo);color:#08206b;padding:10px 16px;border-radius:8px;font-weight:800}
+.skip:focus{top:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#inicio">Pular para o conteúdo</a>
+
+<style>
+.topo{position:fixed;inset:0 0 auto;z-index:50;background:rgba(6,30,110,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px;padding:0 max(4vw,16px);max-width:1240px}
+.marca{display:flex;align-items:center}.marca img{height:46px;width:auto}
+.nav{order:2;margin-left:auto}.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px}
+.nav a{display:block;padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+.nav a:hover,.nav a.ativo{background:rgba(255,255,255,.12);color:var(--amarelo)}
+.cta-topo{margin-left:auto;background:var(--amarelo);color:#08206b;font-weight:800;text-decoration:none;padding:10px 18px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;order:3;white-space:nowrap}
+.menu-bt{display:none;order:4;width:48px;height:48px;border-radius:10px;border:1px solid var(--linha);background:transparent;color:#fff;cursor:pointer;align-items:center;justify-content:center}
+.menu-bt svg{width:24px;height:24px}
+@media(max-width:960px){
+ .menu-bt{display:inline-flex}
+ .nav{margin-left:0}
+ .nav{position:fixed;top:64px;left:0;right:0;background:#061e6e;border-bottom:1px solid var(--linha);max-height:0;overflow:hidden;transition:max-height .25s ease;visibility:hidden}
+ .nav.aberto{max-height:420px;visibility:visible}
+ .nav ul{flex-direction:column;padding:8px max(4vw,16px) 16px}
+ .nav a{padding:14px 12px;font-size:17px;border-bottom:1px solid var(--linha);border-radius:0}
+}
+</style>
+<header class="topo">
+ <div class="wrap">
+  <a class="marca" href="#inicio" aria-label="Expô Jaíba 2027 — início"><img src="logo-expo-3d-sm.webp" alt="Expô Jaíba 2027" width="200" height="121"></a>
+  <a class="cta-topo" data-venda href="https://acessopass.com.br/evento/01a1f8b4-0b9e-707c-8065-0437d3642d31" target="_blank" rel="noopener">Comprar</a>
+  <button class="menu-bt" id="menuBt" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path id="menuIco" d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <nav class="nav" id="menu" aria-label="Menu principal">
+   <ul>
+    <li><a href="#inicio">Início</a></li>
+    <li><a href="#programacao">Programação</a></li>
+    <li><a href="#passaportes">Passaportes</a></li>
+    <li><a href="#pontos-de-venda">Pontos de Venda</a></li>
+    <li><a href="#sobre">Sobre a Expô</a></li>
+    <li><a href="#localizacao">Localização</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+
+<main>
+<style>
+.hero{position:relative;padding-top:64px;background:radial-gradient(120% 80% at 80% 10%,#1fd1c0 0,transparent 55%),linear-gradient(170deg,#0b3bc0 0%,#0a2fa0 45%,#041a5c 100%);overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(32px,5vw,64px) max(5vw,18px) clamp(48px,6vw,80px)}
+.hero-txt{text-align:center}
+.hero-logo{width:min(520px,94%);height:auto;margin:0 auto;filter:drop-shadow(0 10px 24px rgba(0,0,0,.35))}
+.datas{margin:12px auto 10px}.datas img{width:min(330px,72%);height:auto;margin:0 auto}
+.local{display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:18px;margin:6px 0 26px}
+.local svg{width:22px;height:22px;flex:none;color:var(--amarelo)}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.cartaz{position:relative;margin:0 auto;max-width:460px;width:100%}
+.cartaz img{width:100%;height:auto;border-radius:18px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.18);transform:rotate(1.6deg)}
+.cartaz figcaption{font-size:13px;color:var(--suave);text-align:center;margin-top:14px}
+@media(max-width:820px){.hero .grid{grid-template-columns:minmax(0,1fr)}.cartaz{max-width:400px}.cartaz img{transform:none}}
+</style>
+<section id="inicio" class="hero" aria-labelledby="t-inicio">
+ <div class="faixa" aria-hidden="true" style="margin-top:6px"></div>
+ <div class="grid wrap">
+  <div class="hero-txt">
+   <h1 id="t-inicio"><img class="hero-logo" src="logo-expo-3d.webp" alt="Expô Jaíba 2027" width="960" height="583" fetchpriority="high"></h1>
+   <p class="datas"><img src="datas.webp" alt="21 a 25 de abril" width="720" height="176"></p>
+   <p class="local"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg><span data-k="evento.local">Parque de Exposições de Jaíba – MG</span></p>
+   <div class="acoes">
+    <a class="btn btn-am" href="#programacao">Ver programação</a>
+    <a class="btn btn-cl" data-venda href="https://acessopass.com.br/evento/01a1f8b4-0b9e-707c-8065-0437d3642d31" target="_blank" rel="noopener">Comprar passaporte</a>
+   </div>
+  </div>
+  <figure class="cartaz">
+   <img src="programacao-720.webp" srcset="programacao-720.webp 720w, programacao.webp 1080w" sizes="(max-width:820px) 90vw, 460px" width="720" height="960" alt="Arte oficial da programação da Expô Jaíba 2027: 21/04 Show Gospel, 22/04 Matogrosso &amp; Mathias, 23/04 Natanzinho Lima, 24/04 Eduardinho e Di Paullo &amp; Paulino (show duplo), 25/04 Sérgio Silva.">
+   <figcaption>Arte oficial da programação</figcaption>
+  </figure>
+ </div>
+</section>
+
+<style>
+#programacao{background:linear-gradient(180deg,#041a5c,#06237f)}
+.dias{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.dia{background:linear-gradient(180deg,#0d3ac4,#0a2b96);border:1px solid var(--linha);border-radius:20px;padding:22px 16px 24px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px}
+.dia .num{font-family:Anton,Impact,sans-serif;font-size:64px;line-height:1;color:var(--amarelo)}
+.dia .mes{font-weight:900;letter-spacing:.14em;font-size:14px}
+.dia .sem{color:var(--turq);font-weight:800;font-size:15px;margin-bottom:10px;padding-bottom:12px;border-bottom:1px solid var(--linha);width:100%}
+.dia h3{font-size:24px;color:#fff}
+.dia .tag{margin-top:8px;background:var(--amarelo);color:#08206b;font-weight:900;font-size:13px;padding:4px 10px;border-radius:999px}
+.dia .hora{margin-top:8px;font-weight:700;color:var(--suave);white-space:nowrap}
+@media(max-width:1000px){.dias{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
+@media(max-width:520px){.dias{grid-template-columns:minmax(0,1fr)}.dia{display:grid;grid-template-columns:86px minmax(0,1fr);text-align:left;align-items:center;gap:2px 16px;padding:16px 18px}.dia .data{grid-row:1/4;text-align:center}.dia .num{font-size:52px}.dia .sem{border:0;margin:0;padding:0}.dia .tag{justify-self:start;margin-top:4px}}
+</style>
+<section id="programacao" class="band" aria-labelledby="t-prog">
+ <div class="wrap">
+  <div class="head"><h2 id="t-prog">Programação</h2><p class="lead">Cinco noites de shows no Parque de Exposições de Jaíba.</p></div>
+  <ul class="dias" id="listaDias"></ul>
+ </div>
+</section>
+
+<style>
+#passaportes{background:radial-gradient(90% 70% at 50% 0,#14b8aa 0,transparent 60%),#06237f}
+.selo{display:inline-block;margin-top:14px;background:var(--creme);color:#08206b;font-weight:900;padding:8px 16px;border-radius:999px;font-size:15px}
+.passes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:900px;margin:0 auto}
+.pass{position:relative;background:#fff;color:#0a1f5e;border-radius:24px;padding:30px 26px 28px;text-align:center;display:flex;flex-direction:column;align-items:center;box-shadow:0 24px 50px -24px rgba(0,0,0,.6)}
+.pass.top{background:linear-gradient(180deg,#fff7dc,#fff)}
+.pass .tipo{font-weight:900;letter-spacing:.14em;font-size:14px;color:#0a2fa0}
+.pass h3{font-size:clamp(40px,6vw,54px);color:#0a2fa0;margin:2px 0 12px}
+.preco{font-family:Anton,Impact,sans-serif;font-size:clamp(44px,7vw,60px);line-height:1;white-space:nowrap}
+.vista{font-weight:800;margin:6px 0 14px;color:#0a7d72}
+.parc{background:#eef2ff;border-radius:14px;padding:10px 14px;font-size:15px;width:100%}
+.parc b{white-space:nowrap}
+.inc{list-style:none;padding:0;margin:16px 0 22px;font-size:16px;text-align:left}
+.inc li{display:flex;gap:8px;align-items:flex-start;margin:6px 0}
+.inc svg{width:20px;height:20px;flex:none;color:#0a9c8e;margin-top:2px}
+.pass .btn{margin-top:auto;background:#0a2fa0;color:#fff;width:100%;max-width:280px}
+.pass .alt{margin-top:12px;font-weight:700;color:#0a2fa0;padding:8px}
+.nota{text-align:center;color:var(--suave);font-size:15px;margin:22px auto 0;max-width:60ch}
+@media(max-width:680px){.passes{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="passaportes" class="band" aria-labelledby="t-pass">
+ <div class="wrap">
+  <div class="head"><h2 id="t-pass">Passaportes</h2><p class="lead" data-k="passaportes.chamada">Garanta já o seu passaporte online ou nos pontos de venda oficiais.</p><span class="selo" data-k="passaportes.validade">Válidos para todos os dias do evento</span></div>
+  <div class="passes" id="listaPasses"></div>
+  <p class="nota" data-k="passaportes.pagamento">Pagamento à vista via Pix ou débito. No cartão de crédito, em até 4×.</p>
+ </div>
+</section>
+
+<style>
+#pontos-de-venda{background:linear-gradient(180deg,#06237f,#041a5c)}
+.pontos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:960px;margin:0 auto}
+.ponto{border:1px solid var(--linha);background:rgba(255,255,255,.06);border-radius:22px;padding:26px;display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;align-items:start}
+.ponto .ic{width:56px;height:56px;border-radius:16px;background:var(--amarelo);color:#08206b;display:grid;place-items:center}
+.ponto .ic svg{width:28px;height:28px}
+.ponto h3{font-family:Archivo,sans-serif;font-weight:900;font-size:21px;line-height:1.2}
+.ponto address{font-style:normal;color:var(--suave);margin-top:6px}
+.ponto .mapa{display:inline-block;margin-top:10px;font-weight:800;color:var(--amarelo)}
+@media(max-width:680px){.pontos{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="pontos-de-venda" class="band" aria-labelledby="t-pontos">
+ <div class="wrap">
+  <div class="head"><h2 id="t-pontos">Pontos de Venda</h2><p class="lead">Compre online ou pessoalmente em um dos pontos oficiais em Jaíba.</p><a class="btn btn-am" style="margin-top:18px" data-venda href="https://acessopass.com.br/evento/01a1f8b4-0b9e-707c-8065-0437d3642d31" target="_blank" rel="noopener">Comprar online</a></div>
+  <div class="pontos" id="listaPontos"></div>
+ </div>
+</section>
+
+<style>
+#sobre{background:var(--creme);color:#0a1f5e}
+#sobre h2{color:#0a2fa0}#sobre .lead{color:#33416f}
+.destaques{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.destaques li{background:#fff;border-radius:20px;padding:24px 16px;text-align:center;box-shadow:0 10px 30px -18px rgba(10,47,160,.5)}
+.destaques .ic{width:64px;height:64px;margin:0 auto 12px;border-radius:50%;background:#0a2fa0;color:var(--amarelo);display:grid;place-items:center}
+.destaques svg{width:32px;height:32px}
+.destaques h3{font-family:Archivo,sans-serif;font-weight:900;font-size:18px;color:#0a2fa0}
+.destaques p{margin:6px 0 0;font-size:15px;color:#33416f}
+@media(max-width:1000px){.destaques{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}}
+</style>
+<section id="sobre" class="band" aria-labelledby="t-sobre">
+ <div class="wrap">
+  <div class="head"><h2 id="t-sobre">Sobre a Expô</h2><p class="lead" data-k="sobre.texto">A Expô Jaíba é o grande encontro do agronegócio, da cultura e do entretenimento do Norte de Minas. Cinco dias que reúnem produtores, famílias e visitantes no Parque de Exposições de Jaíba.</p></div>
+  <ul class="destaques" id="listaDestaques"></ul>
+ </div>
+</section>
+
+<style>
+#localizacao{background:linear-gradient(170deg,#0a2fa0,#041a5c)}
+.loc{max-width:760px;margin:0 auto;text-align:center;border:1px solid var(--linha);border-radius:24px;padding:clamp(28px,5vw,48px) 22px;background:rgba(255,255,255,.05)}
+.loc .pin{width:72px;height:72px;margin:0 auto 16px;color:var(--amarelo)}
+.loc h3{font-size:clamp(30px,5vw,44px);color:var(--creme)}
+.loc p{color:var(--suave);margin:10px 0 0}
+.loc .btn{margin-top:22px}
+</style>
+<section id="localizacao" class="band" aria-labelledby="t-loc">
+ <div class="wrap">
+  <div class="head"><h2 id="t-loc">Localização</h2></div>
+  <div class="loc">
+   <svg class="pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+   <h3 data-k="evento.local">Parque de Exposições de Jaíba – MG</h3>
+   <p data-k="evento.datasExtenso">De 21 a 25 de abril de 2027</p>
+   <div id="rota"></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<style>
+.rodape{background:#031243;padding:48px max(5vw,18px) 28px;text-align:center}
+.rodape .rotulo{font-weight:800;letter-spacing:.3em;font-size:14px;color:var(--suave);margin:0 0 22px}
+.realiz{list-style:none;margin:0 auto;padding:0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:28px 48px;max-width:960px}
+.realiz img{height:60px;width:auto}
+.rodape .fim{margin:36px auto 0;padding-top:20px;border-top:1px solid var(--linha);font-size:14px;color:var(--suave);max-width:960px}
+.rodape .fim a{color:var(--amarelo);font-weight:700}
+@media(max-width:520px){.realiz img{height:46px}}
+</style>
+<footer class="rodape">
+ <div class="faixa" aria-hidden="true" style="margin:-48px calc(-1*max(5vw,18px)) 40px"></div>
+ <p class="rotulo">REALIZAÇÃO</p>
+ <ul class="realiz" id="listaRealiz"></ul>
+ <p class="fim"><span data-k="evento.nome">Expô Jaíba 2027</span> · <span data-k="evento.datasExtenso">De 21 a 25 de abril de 2027</span> · <a href="#inicio">Voltar ao topo</a></p>
+</footer>
+
+<script>
+{
+/* =========================================================
+   CONFIGURAÇÃO DO SITE — edite aqui textos, preços e links.
+   - horario: deixe null até a organização confirmar (ex.: "22h").
+   - rotaUrl / mapaUrl: deixe null até a organização fornecer o link oficial.
+   - redes/contatos: só preencha com dados fornecidos pela organização.
+   ========================================================= */
+const SITE = {
+  /* Link oficial de vendas online (todos os botões de compra usam este endereço) */
+  vendasUrl: "https://acessopass.com.br/evento/01a1f8b4-0b9e-707c-8065-0437d3642d31",
+  evento: {
+    nome: "Expô Jaíba 2027",
+    datasExtenso: "De 21 a 25 de abril de 2027",
+    local: "Parque de Exposições de Jaíba – MG",
+    rotaUrl: null
+  },
+  programacao: [
+    { dia: "21", mes: "ABRIL", semana: "Quarta-feira", atracao: "Show Gospel", tag: null, horario: null },
+    { dia: "22", mes: "ABRIL", semana: "Quinta-feira", atracao: "Matogrosso & Mathias", tag: null, horario: null },
+    { dia: "23", mes: "ABRIL", semana: "Sexta-feira", atracao: "Natanzinho Lima", tag: null, horario: null },
+    { dia: "24", mes: "ABRIL", semana: "Sábado", atracao: "Eduardinho e Di Paullo & Paulino", tag: "Show duplo", horario: null },
+    { dia: "25", mes: "ABRIL", semana: "Domingo", atracao: "Sérgio Silva", tag: null, horario: null }
+  ],
+  passaportes: {
+    chamada: "Garanta já o seu passaporte online ou nos pontos de venda oficiais.",
+    validade: "Válidos para todos os dias do evento",
+    pagamento: "Pagamento à vista via Pix ou débito. No cartão de crédito, em até 4×.",
+    itens: [
+      { tipo: "Passaporte", nome: "Pista", vista: 100, parcelas: 4, valorParcela: 27.5, totalCartao: 110,
+        inclui: ["Acesso à pista nos 5 dias de evento"], destaque: false },
+      { tipo: "Passaporte", nome: "Camarote", vista: 300, parcelas: 4, valorParcela: 82.5, totalCartao: 330,
+        inclui: ["Acesso à pista e ao camarote", "Válido nos 5 dias de evento"], destaque: true }
+    ]
+  },
+  pontosDeVenda: [
+    { nome: "Universo dos Celulares", endereco: "Av. Coronel Moacir José Silva, 168, Centro, Jaíba–MG", mapaUrl: null, icone: "loja" },
+    { nome: "Sindicato Rural de Jaíba e Matias Cardoso", endereco: "Rua César Lima, 204 A, Centro, Jaíba–MG", mapaUrl: null, icone: "predio" }
+  ],
+  sobre: {
+    texto: "A Expô Jaíba é o grande encontro do agronegócio, da cultura e do entretenimento do Norte de Minas. Cinco dias que reúnem produtores, famílias e visitantes no Parque de Exposições de Jaíba.",
+    destaques: [
+      { titulo: "Shows", texto: "Grandes atrações da música em todas as noites.", icone: "mic" },
+      { titulo: "Rodeio", texto: "Tradição e emoção na arena.", icone: "chapeu" },
+      { titulo: "Agricultura familiar", texto: "A força de quem produz no campo.", icone: "broto" },
+      { titulo: "Estandes", texto: "Negócios, produtos e novidades do agro.", icone: "tenda" },
+      { titulo: "Praça de alimentação", texto: "Sabores para toda a família.", icone: "prato" }
+    ]
+  },
+  realizacao: [
+    { nome: "Sindicato Rural de Jaíba e Matias Cardoso", logo: "logo-sindicato.webp", w: 700, h: 170 },
+    { nome: "Prefeitura de Jaíba", logo: "logo-prefeitura.webp", w: 586, h: 180 },
+    { nome: "Empresário João Wellington", logo: "logo-joao-wellington.webp", w: 554, h: 180 }
+  ]
+};
+
+const ICONES = {
+  mic: '<path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+  chapeu: '<path d="M8 9c0-2.5 1.8-4 4-4s4 1.5 4 4v3H8V9Z"/><path d="M2 13c2 2 5.5 3 10 3s8-1 10-3c-1.5-.5-3-.6-4-.5-1.5.6-3.8 1-6 1s-4.5-.4-6-1c-1-.1-2.5 0-4 .5Z"/>',
+  broto: '<path d="M12 21v-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M12 13C12 8 8.5 5 3 5c0 5 3.5 8 9 8Zm0-2c0-4.4 3-7 8-7 0 4.4-3 7-8 7Z"/>',
+  tenda: '<path d="M12 3 2 10h20L12 3Z"/><path d="M4 11h16v9h-5v-5h-6v5H4v-9Z"/>',
+  prato: '<path d="M7 3v8a2 2 0 0 1-1 1.7V21H4v-8.3A2 2 0 0 1 3 11V3h1v6h1V3h1v6h1V3h0Zm10 0c2 0 3 2.5 3 6s-1 4-2 4.5V21h-2V3h1Z"/>',
+  loja: '<path d="M4 4h16l1 5a3 3 0 0 1-5 2 3 3 0 0 1-4 0 3 3 0 0 1-4 0 3 3 0 0 1-5-2l1-5Z"/><path d="M5 13h14v8H5v-8Zm5 2v6h4v-6h-4Z"/>',
+  predio: '<path d="M12 2 3 7v2h18V7l-9-5ZM5 10h2v8H5v-8Zm4 0h2v8H9v-8Zm4 0h2v8h-2v-8Zm4 0h2v8h-2v-8ZM3 19h18v2H3v-2Z"/>'
+};
+const CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>';
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const brl = v => v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+const ico = (k, cls) => `<span class="${cls}" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor">${ICONES[k] || ""}</svg></span>`;
+const safeUrl = u => (typeof u === "string" && /^https:\/\//i.test(u)) ? u : null;
+const VENDA = safeUrl(SITE.vendasUrl) || "#pontos-de-venda";
+document.querySelectorAll("[data-venda]").forEach(a => a.href = VENDA);
+
+/* textos simples com data-k="caminho.no.objeto" */
+document.querySelectorAll("[data-k]").forEach(el => {
+  const v = el.dataset.k.split(".").reduce((o, k) => o && o[k], SITE);
+  if (typeof v === "string") el.textContent = v;
+});
+
+document.getElementById("listaDias").innerHTML = SITE.programacao.map(d => `
+  <li class="dia">
+    <div class="data"><div class="num">${esc(d.dia)}</div><div class="mes">${esc(d.mes)}</div></div>
+    <div class="sem">${esc(d.semana)}</div>
+    <h3>${esc(d.atracao)}</h3>
+    ${d.tag ? `<span class="tag">${esc(d.tag)}</span>` : ""}
+    ${d.horario ? `<span class="hora">${esc(d.horario)}</span>` : ""}
+  </li>`).join("");
+
+document.getElementById("listaPasses").innerHTML = SITE.passaportes.itens.map(p => `
+  <article class="pass${p.destaque ? " top" : ""}" aria-label="Passaporte ${esc(p.nome)}">
+    <span class="tipo">${esc(p.tipo).toUpperCase()}</span>
+    <h3>${esc(p.nome)}</h3>
+    <div class="preco">${esc(brl(p.vista))}</div>
+    <div class="vista">à vista no Pix ou débito</div>
+    <div class="parc">ou <b>${esc(p.parcelas)}× de ${esc(brl(p.valorParcela))}</b> no cartão<br>total de <b>${esc(brl(p.totalCartao))}</b></div>
+    <ul class="inc">${p.inclui.map(i => `<li>${CHECK}<span>${esc(i)}</span></li>`).join("")}</ul>
+    <a class="btn" href="${esc(VENDA)}" target="_blank" rel="noopener">Comprar online</a>
+    <a class="alt" href="#pontos-de-venda">Ver pontos de venda</a>
+  </article>`).join("");
+
+document.getElementById("listaPontos").innerHTML = SITE.pontosDeVenda.map(p => {
+  const u = safeUrl(p.mapaUrl);
+  return `<article class="ponto">
+    ${ico(p.icone, "ic")}
+    <div><h3>${esc(p.nome)}</h3><address>${esc(p.endereco)}</address>
+    ${u ? `<a class="mapa" href="${esc(u)}" target="_blank" rel="noopener">Ver no mapa</a>` : ""}</div>
+  </article>`;
+}).join("");
+
+document.getElementById("listaDestaques").innerHTML = SITE.sobre.destaques.map(d => `
+  <li>${ico(d.icone, "ic")}<h3>${esc(d.titulo)}</h3><p>${esc(d.texto)}</p></li>`).join("");
+
+const rota = safeUrl(SITE.evento.rotaUrl);
+if (rota) document.getElementById("rota").innerHTML = `<a class="btn btn-am" href="${esc(rota)}" target="_blank" rel="noopener">Traçar rota</a>`;
+
+document.getElementById("listaRealiz").innerHTML = SITE.realizacao.map(r => `
+  <li><img src="${esc(r.logo)}" alt="${esc(r.nome)}" width="${esc(r.w)}" height="${esc(r.h)}"></li>`).join("");
+
+/* menu recolhível */
+const bt = document.getElementById("menuBt"), menu = document.getElementById("menu"), icoPath = document.getElementById("menuIco");
+const setMenu = open => {
+  menu.classList.toggle("aberto", open);
+  bt.setAttribute("aria-expanded", String(open));
+  bt.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+  icoPath.setAttribute("d", open ? "M6 6l12 12M18 6 6 18" : "M4 7h16M4 12h16M4 17h16");
+};
+bt.addEventListener("click", () => setMenu(bt.getAttribute("aria-expanded") !== "true"));
+menu.addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && menu.classList.contains("aberto")) { setMenu(false); bt.focus(); } });
+matchMedia("(min-width:961px)").addEventListener("change", e => { if (e.matches) setMenu(false); });
+
+/* foco vai para a seção ao navegar pelo menu (teclado/leitor de tela) */
+document.addEventListener("click", e => {
+  const a = e.target.closest('a[href^="#"]'); if (!a) return;
+  const alvo = document.getElementById(a.getAttribute("href").slice(1)); if (!alvo) return;
+  alvo.setAttribute("tabindex", "-1"); setTimeout(() => alvo.focus({ preventScroll: true }), 0);
+});
+
+/* destaca o item do menu da seção visível */
+const links = [...menu.querySelectorAll("a")];
+const obs = new IntersectionObserver(ents => ents.forEach(en => {
+  if (en.isIntersecting) links.forEach(l => l.classList.toggle("ativo", l.getAttribute("href") === "#" + en.target.id));
+}), { rootMargin: "-45% 0px -50% 0px" });
+document.querySelectorAll("main section[id]").forEach(s => obs.observe(s));
+}
+</script>
+</body>
+</html>
